@@ -7,7 +7,7 @@
 **TaskFlow** - это простой таск-менеджер (backend: Python/Flask, frontend: HTML/JS, DB: SQLIte), созданный для отработки навыков тестирования полного цикла (STLC).
 
 ## Примененные инструменты
-* **Web & UI:** Chrome DevTools, Postman (REST), Charles (Proxy), Mockoon (Mocks).
+* **Web & UI:** Chrome DevTools, Postman (REST), Fiddler Classic (Proxy), Mockoon (Mocks).
 * **Backend & DB:** SQL (SQLite), DBeaver, pgAdmin.
 * **Нагрузка и Автоматизация:** Apache JMeter, Docker, Jenkins (CI/CD).
 * **Инфраструктура:** Git, GitHub, VS Code, CMD/Git Bash.
